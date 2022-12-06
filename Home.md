@@ -52,40 +52,34 @@ Skills: Secure Shell · Communication · Team Work · Robotic · Keras · Tensor
 
 ## Competitions
 
-* **CASPI Student Snow Plow Competition**, issued by Canadian Automated Snow Plow Initiative<br/>
+* [**Autonomous Snowplow Competition**](https://www.autosnowplow.com/welcome.html) (ASC), issued by [The Institute of Navigation](https://www.ion.org/) (ION)
 
-* **Autonomous Snowplow Competition** (CAS), issued by The Institute of Navigation (ION)
-
-* **Canadian Automated Snow Plow Competition** (CASPI), issued by Canadian Automated Snow Plow Competition<br/>
+* [**Canadian Automated Snow Plow Competition**](https://www.suasnews.com/2020/01/2020-canadian-automated-snow-plow-competition-call-for-participation/) (CASPI), issued by Canadian Automated Snow Plow Competition and [Caveo](https://www.cavcoe.com/)<br/>
 <br/>
 <br/>
 
 
 ## Awards
 
-* **First Place for the Virtual Demonstration Event** <br/>
-2021 CASPI Student Snow Plow Competition<br/>
-Issued by Canadian Automated Snow Plow Initiative · May 2021<br/><br/>
+* **First Place for the Virtual Demonstration Event**, CASPI Student Snow Plow Competition<br/>
+May 2021 · Issued by Canadian Automated Snow Plow Initiative<br/><br/>
 
-* **Winner of the Technical Paper** <br/>
-2021 CASPI Student Snow Plow Competition<br/>
-Issued by Canadian Automated Snow Plow Initiative · May 2021<br/><br/>
+* **Winner of the Technical Paper**, Canadian Automated Snow Plow Competition (CASPI)<br/>
+May 2021 · Issued by Canadian Automated Snow Plow Initiative<br/><br/>
 
-* **Best Student Poster award**<br/>
-2021 Autonomous Snowplow Competition<br/>
-Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+* **Best Student Poster award**, Autonomous Snowplow Competition (ASC)<br/>
+May 2021 · Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
 
 * **First place - Single Team - Single-I Snowfield Overall**<br/>
 2021 Autonomous Snowplow Competition<br/>
-Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+May 2021 · Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
 
-* **Second place - Squad (Two Teams) - Triple-I Snowfield Overall**<br/>
-2021 Autonomous Snowplow Competition<br/>
-Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+* **Second place - Squad (Two Teams) - Triple-I Snowfield Overall**, Autonomous Snowplow Competition<br/>
+May 2021 · Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
 
 * **Best Technical Paper Award**<br/>
-2020 Canadian Automated Snow Plow Competition<br/>
-Issued by Canadian Automated Snow Plow Competition · May 2020<br/><br/>
+2020 Canadian Automated Snow Plow Competition (CASPI)<br/>
+May 2021 · Issued by Canadian Automated Snow Plow Competition · May 2020<br/><br/>
 <br/>
 <br/>
 
