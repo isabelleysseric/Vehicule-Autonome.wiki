@@ -35,8 +35,60 @@ Projets du club de Vehicules Autonomes de l'Université Laval (VAUL) en Robotiqu
 
 
 ## Introduction
+
+Design of obstacle detection algorithms with Lidar and camera data using ROS<br/>
+* Autonomous Snowplow American Competition ASC ION (January 2020 8th, 2021 1st and 2022)<br/>
+* Canadian Automated Snow Plow Competition CASPI (Cancelled May 2020, 2021 1st and 2022)<br/><br/>
+
+Skills: Secure Shell · Communication · Team Work · Robotic · Keras · TensorFlow · Linux · Secure Shell (SSH) · Docker · Computer vision · Research, analysis and synthesis of scientific articles · Deep learning · Intelligence artificielle · Gestion de projet · Robot Operating System · Scikit Learn · OpenCV<br/>
+<br/>
+
+
+##
+
+## Algorithms
+
+
+
+## Competitions
+
+* **CASPI Student Snow Plow Competition**, issued by Canadian Automated Snow Plow Initiative<br/>
+
+* **Autonomous Snowplow Competition** (CAS), issued by The Institute of Navigation (ION)
+
+* **Canadian Automated Snow Plow Competition** (CASPI), issued by Canadian Automated Snow Plow Competition<br/>
 <br/>
 <br/>
+
+
+## Awards
+
+* **First Place for the Virtual Demonstration Event** <br/>
+2021 CASPI Student Snow Plow Competition<br/>
+Issued by Canadian Automated Snow Plow Initiative · May 2021<br/><br/>
+
+* **Winner of the Technical Paper** <br/>
+2021 CASPI Student Snow Plow Competition<br/>
+Issued by Canadian Automated Snow Plow Initiative · May 2021<br/><br/>
+
+* **Best Student Poster award**<br/>
+2021 Autonomous Snowplow Competition<br/>
+Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+
+* **First place - Single Team - Single-I Snowfield Overall**<br/>
+2021 Autonomous Snowplow Competition<br/>
+Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+
+* **Second place - Squad (Two Teams) - Triple-I Snowfield Overall**<br/>
+2021 Autonomous Snowplow Competition<br/>
+Issued by The Institute of Navigation (ION) · Apr 2021<br/><br/>
+
+* **Best Technical Paper Award**<br/>
+2020 Canadian Automated Snow Plow Competition<br/>
+Issued by Canadian Automated Snow Plow Competition · May 2020<br/><br/>
+<br/>
+<br/>
+
 
 ## Conclusion
 <br/>
